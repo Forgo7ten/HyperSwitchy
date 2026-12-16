@@ -1,0 +1,37 @@
+# Project-specific R8 keep rules for HyperSwitchy.
+# AGP 9 automatically merges all keep rule files in src/main/keepRules.
+
+# Shizuku UserService: instantiated via reflection in the remote Shizuku process.
+-keep class com.lee.hyperswitchy.AssistantControl {
+    public <init>();
+    public <methods>;
+}
+
+# Generated AIDL interface / Stub / Proxy (including destroy() transaction 16777114
+# invoked remotely by the Shizuku server rather than local client code).
+-keep class com.lee.hyperswitchy.IAssistantControl {
+    <fields>;
+    <methods>;
+}
+-keep class com.lee.hyperswitchy.IAssistantControl$Stub {
+    <fields>;
+    <methods>;
+}
+-keep class com.lee.hyperswitchy.IAssistantControl$Stub$Proxy {
+    <fields>;
+    <methods>;
+}
+
+# Shizuku provider and IPC interfaces (shizuku-api/aidl/shared ship empty consumer rules).
+-keep class rikka.shizuku.ShizukuProvider {
+    public <init>();
+    <methods>;
+}
+-keep class moe.shizuku.server.** {
+    <fields>;
+    <methods>;
+}
+-keep class rikka.shizuku.aidl.** {
+    <fields>;
+    <methods>;
+}

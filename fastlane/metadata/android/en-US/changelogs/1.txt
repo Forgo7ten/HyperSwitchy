@@ -1,0 +1,5 @@
+• Switch default digital assistant and HyperOS long-press power button action via Shizuku
+• Detect and fix HyperOS background popup (AppOp 10021) and background freeze restrictions
+• Manage system Passkey (Credential Manager) preferred/enabled providers and Autofill service (Android 14+)
+• Save and restore original settings before the first change
+• Material 3 UI with dark mode and Material You dynamic colors

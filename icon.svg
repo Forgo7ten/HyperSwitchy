@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+    <defs>
+        <linearGradient id="a-bg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#192E69"/>
+            <stop offset="0.55" stop-color="#41418F"/>
+            <stop offset="1" stop-color="#7444B7"/>
+        </linearGradient>
+        <radialGradient id="a-glow">
+            <stop offset="0" stop-color="#829BFF" stop-opacity=".35"/>
+            <stop offset="1" stop-color="#829BFF" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="a-flow" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#A2F6DC"/>
+            <stop offset="1" stop-color="#42B9E8"/>
+        </linearGradient>
+        <linearGradient id="a-knob" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#91F6D8"/>
+            <stop offset="1" stop-color="#3BC4D8"/>
+        </linearGradient>
+    </defs>
+
+    <!-- Background -->
+    <rect x="4" y="4" width="120" height="120" rx="31"
+        fill="url(#a-bg)"/>
+    <circle cx="64" cy="58" r="58" fill="url(#a-glow)"/>
+
+    <rect x="5" y="5" width="118" height="118" rx="30"
+        fill="none" stroke="#FFFFFF" stroke-opacity=".12"/>
+
+    <!-- Orbit -->
+    <ellipse cx="64" cy="64" rx="46" ry="34"
+        transform="rotate(-25 64 64)"
+        fill="none" stroke="#D8E5FF"
+        stroke-opacity=".18" stroke-width="1.5"
+        stroke-dasharray="2 6"/>
+
+    <!-- Flow glow -->
+    <g fill="none" stroke-linecap="round">
+        <path d="M23 42 C40 42 44 58 64 58 C84 58 89 86 105 86"
+            stroke="#FFFFFF" stroke-opacity=".15" stroke-width="15"/>
+        <path d="M23 86 C40 86 44 70 64 70 C84 70 89 42 105 42"
+            stroke="#65E7D2" stroke-opacity=".2" stroke-width="15"/>
+    </g>
+
+    <!-- Main flow -->
+    <g fill="none" stroke-linecap="round">
+        <path d="M23 42 C40 42 44 58 64 58 C84 58 89 86 105 86"
+            stroke="#F6FBFF" stroke-width="7"/>
+        <path d="M23 86 C40 86 44 70 64 70 C84 70 89 42 105 42"
+            stroke="url(#a-flow)" stroke-width="7"/>
+    </g>
+
+    <!-- Endpoint rings -->
+    <g fill="#263D7D" stroke-width="2.5">
+        <circle cx="23" cy="42" r="8" stroke="#FFFFFF"/>
+        <circle cx="105" cy="86" r="8" stroke="#FFFFFF"/>
+        <circle cx="23" cy="86" r="8" stroke="#75EBD7"/>
+        <circle cx="105" cy="42" r="8" stroke="#75EBD7"/>
+    </g>
+
+    <g>
+        <circle cx="23" cy="42" r="3" fill="#FFFFFF"/>
+        <circle cx="105" cy="86" r="3" fill="#FFFFFF"/>
+        <circle cx="23" cy="86" r="3" fill="#8AF0D9"/>
+        <circle cx="105" cy="42" r="3" fill="#8AF0D9"/>
+    </g>
+
+    <!-- Central hub -->
+    <circle cx="64" cy="64" r="28"
+        fill="#1D306B" stroke="#DCE9FF"
+        stroke-opacity=".65" stroke-width="2"/>
+
+    <circle cx="64" cy="64" r="22"
+        fill="#F7FAFF"/>
+
+    <circle cx="64" cy="64" r="18"
+        fill="none" stroke="#D8E3F8" stroke-width="1.5"/>
+
+    <!-- Switch -->
+    <rect x="45" y="56" width="38" height="16"
+        rx="8" fill="#304777"/>
+
+    <circle cx="71" cy="64" r="6"
+        fill="url(#a-knob)"/>
+
+    <!-- Main sparkle -->
+    <path d="M64 15 L67 21 L73 24 L67 27 L64 33 L61 27 L55 24 L61 21 Z"
+        fill="#F4FBFF"/>
+
+    <!-- Small particles -->
+    <circle cx="91" cy="22" r="2" fill="#A1F5DF"/>
+    <circle cx="36" cy="23" r="2" fill="#FFFFFF" opacity=".8"/>
+    <circle cx="95" cy="105" r="2.5" fill="#9AEBD9"/>
+
+    <path d="M34 105 L36 109 L40 111 L36 113 L34 117 L32 113 L28 111 L32 109 Z"
+        fill="#B6B9FF" opacity=".9"/>
+</svg>

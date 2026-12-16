@@ -1,0 +1,15 @@
+HyperSwitchy lets you change the default digital assistant, long-press power button action, and system Passkey (Credential Manager) / Autofill providers on Xiaomi HyperOS without root or accessibility services.
+
+Using Shizuku, HyperSwitchy reads and writes the underlying Android and HyperOS settings directly, and saves your original configuration before the first change so you can restore it at any time.
+
+Features:
+• Digital Assistant & Power Key: Independently configure the long-press power button (Power menu, XiaoAI, or Follow default assistant) and the system default digital assistant role.
+• HyperOS Diagnostics: Automatically checks Xiaomi background popup permission (AppOp 10021) and background battery-freeze restriction (MILLET_NO_RESTRICT_APP) so third-party assistants open reliably over other apps.
+• Passkey & Autofill Providers (Android 14+): Pick your preferred Credential Provider Service, toggle additional providers (such as disabling Google Password Manager when it preempts WebAuthn), and either sync Autofill with your preferred provider or choose one separately.
+• Safe & Reversible: Never reads or touches vault contents, passwords, or passkeys. Saves original settings before the first change for one-tap restoration.
+• Material 3 UI: Clean Jetpack Compose interface with light/dark/system themes and Material You dynamic colors.
+
+Requirements:
+• Android 13+ (Android 14+ for Passkey / Credential Provider switching).
+• Shizuku installed and running (no root required).
+• Power-key routing and HyperOS popup/freeze checks are designed for Xiaomi HyperOS.

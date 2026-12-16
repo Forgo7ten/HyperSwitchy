@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.62"
+        android:scaleY="0.62"
+        android:translateX="14.32"
+        android:translateY="14.32">
+        <!-- Crossing flows (trimmed outside central hub) -->
+        <path
+            android:pathData="M28,44 C37,46 41,53 45,56 M83,72 C88,76 92,83 100,85 M28,84 C37,82 41,75 45,72 M83,56 C88,52 92,45 100,43"
+            android:strokeColor="#FF000000"
+            android:strokeLineCap="round"
+            android:strokeWidth="6.5" />
+
+        <!-- Endpoint rings -->
+        <path
+            android:fillColor="#FF000000"
+            android:fillType="evenOdd"
+            android:pathData="M15,42A8,8 0,1 0,31 42A8,8 0,1 0,15 42Z M19,42A4,4 0,1 0,27 42A4,4 0,1 0,19 42Z M97,86A8,8 0,1 0,113 86A8,8 0,1 0,97 86Z M101,86A4,4 0,1 0,109 86A4,4 0,1 0,101 86Z M15,86A8,8 0,1 0,31 86A8,8 0,1 0,15 86Z M19,86A4,4 0,1 0,27 86A4,4 0,1 0,19 86Z M97,42A8,8 0,1 0,113 42A8,8 0,1 0,97 42Z M101,42A4,4 0,1 0,109 42A4,4 0,1 0,101 42Z" />
+
+        <!-- Central hub with switch pill cutout and solid knob -->
+        <path
+            android:fillColor="#FF000000"
+            android:fillType="evenOdd"
+            android:pathData="M40,64A24,24 0,1 0,88 64A24,24 0,1 0,40 64Z M53,55H75A9,9 0,0 1,75 73H53A9,9 0,0 1,53 55Z" />
+        <path
+            android:fillColor="#FF000000"
+            android:pathData="M65,64A6,6 0,1 0,77 64A6,6 0,1 0,65 64Z" />
+
+        <!-- Sparkles -->
+        <path
+            android:fillColor="#FF000000"
+            android:pathData="M64,15 L67,21 L73,24 L67,27 L64,33 L61,27 L55,24 L61,21 Z M34,105 L36,109 L40,111 L36,113 L34,117 L32,113 L28,111 L32,109 Z" />
+    </group>
+</vector>
